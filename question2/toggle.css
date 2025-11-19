@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navigator{
+height: 60px;
+width: 100%;
+background-color: aqua;
+ justify-content: center;
+display: flex;
+flex-direction: column;
+}
+header{
+    font-size: 40px;
+    color: beige;
+    margin-left: 10px;
+    display: flex;
+
+}
+#toggle{
+    display: none;
+
+}
+li{
+    margin: 10px;
+    list-style: none;
+    color: aqua;
+    margin-left: 10px;
+}
